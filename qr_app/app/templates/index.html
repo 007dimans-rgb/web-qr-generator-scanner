@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8 mx-auto text-center">
+        <h1 class="display-4 mb-4">
+            <i class="fas fa-qrcode text-primary"></i>
+            QR Код Генератор та Сканер
+        </h1>
+        <p class="lead mb-5">
+            Простий та зручний інструмент для створення та сканування QR-кодів.
+        </p>
+        
+        <div class="row mt-5">
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <i class="fas fa-plus-circle fa-3x text-success mb-3"></i>
+                        <h3>Створити QR код</h3>
+                        <p>Створіть QR-код з тексту, URL, контакту або налаштувань Wi-Fi</p>
+                        <a href="/generate-page" class="btn btn-success btn-lg">
+                            <i class="fas fa-plus"></i> Створити
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body text-center">
+                        <i class="fas fa-camera fa-3x text-info mb-3"></i>
+                        <h3>Сканувати QR код</h3>
+                        <p>Скануйте QR-коди через веб-камеру або завантажуючи зображення</p>
+                        <a href="/scan-page" class="btn btn-info btn-lg text-white">
+                            <i class="fas fa-camera"></i> Сканувати
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="alert alert-secondary mt-4">
+            <i class="fas fa-info-circle"></i> 
+            Всі операції зберігаються в історію. Ви можете експортувати історію в CSV.
+        </div>
+    </div>
+</div>
+{% endblock %}
